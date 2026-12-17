@@ -1,0 +1,40 @@
+{
+  "$meta": {
+    "schema_version": 1,
+    "name": "电子羊插件源",
+    "version": "2026-12-17T13:40:54Z",
+    "updated_at": "2026-12-17T13:40:54Z",
+    "repository": "https://github.com/yesbabeiwill/astrbot-registry",
+    "homepage": "https://github.com/yesbabeiwill/astrbot-registry",
+    "description": "电子羊 · 以太同行的 AstrBot 插件，由电子羊维护，非 AstrBot 官方市场。",
+    "categories": [
+      {
+        "id": "ai_context",
+        "display_name": "AI 对话"
+      }
+    ]
+  },
+  "Aethermate/astrbot_plugin_aethermate": {
+    "name": "astrbot_plugin_aethermate",
+    "display_name": "以太同行 · 南方度假企鹅",
+    "version": "0.8.9",
+    "author": "Aethermate",
+    "repo": "https://github.com/yesbabeiwill/astrbot_plugin_aethermate",
+    "market_plugin_id": "Aethermate/astrbot_plugin_aethermate",
+    "category": "ai_context",
+    "desc": "用 QQ 和以太同行的工坊角色聊天。支持本机记忆、日记、梦境和主动消息。需电子羊账号和 QQ 接入端，模型按用量计费。",
+    "tags": [
+      "电子羊",
+      "南方度假企鹅",
+      "以太同行",
+      "QQ"
+    ],
+    "support_platforms": [
+      "aiocqhttp"
+    ],
+    "updated_at": "2026-12-17T13:40:54Z",
+    "commit_sha": "f154dda9ed1e1587aca80bd72a7574ea1279eab3",
+    "logo": "https://yesbabeiwill.github.io/astrbot-registry/logo.png",
+    "download_url": "https://codeload.github.com/yesbabeiwill/astrbot_plugin_aethermate/zip/f154dda9ed1e1587aca80bd72a7574ea1279eab3"
+  }
+}
