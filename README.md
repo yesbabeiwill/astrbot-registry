@@ -10,7 +10,7 @@ https://yesbabeiwill.github.io/astrbot-registry/plugins.json
 
 已装旧版：先备份本机 data。仓库直装版可在「已安装」中打开企鹅的更多菜单，选择「更换插件源」，绑定本源的同名插件。旧测试版如果提示缺少仓库地址，直接从电子羊插件源安装同名插件，不要清除旧数据。刷新插件源后，若有新版本可手动更新。添加源不会静默升级。
 
-## [以太同行 · 南方度假企鹅 v0.8.14](https://github.com/yesbabeiwill/astrbot_plugin_aethermate)
+## [以太同行 · 南方度假企鹅 v0.8.15](https://github.com/yesbabeiwill/astrbot_plugin_aethermate)
 
 需要本机 AstrBot、电子羊账号及自行配置的 QQ 接入端。打开插件页可查看图文引导。模型按用量计费，使用非官方接入端可能有账号或隐私风险。我们只提供自己的插件，不提供第三方安装包。
 
