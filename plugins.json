@@ -2,8 +2,8 @@
   "$meta": {
     "schema_version": 1,
     "name": "电子羊插件源",
-    "version": "2026-12-19T17:28:21Z",
-    "updated_at": "2026-12-19T17:28:21Z",
+    "version": "2026-12-20T23:46:03Z",
+    "updated_at": "2026-12-20T23:46:03Z",
     "repository": "https://github.com/yesbabeiwill/astrbot-registry",
     "homepage": "https://github.com/yesbabeiwill/astrbot-registry",
     "description": "电子羊 · 以太同行的 AstrBot 插件，由电子羊维护，非 AstrBot 官方市场。",
@@ -17,7 +17,7 @@
   "Aethermate/astrbot_plugin_aethermate": {
     "name": "astrbot_plugin_aethermate",
     "display_name": "以太同行 · 南方度假企鹅",
-    "version": "0.8.18",
+    "version": "0.8.19",
     "author": "Aethermate",
     "repo": "https://github.com/yesbabeiwill/astrbot_plugin_aethermate",
     "market_plugin_id": "Aethermate/astrbot_plugin_aethermate",
@@ -32,9 +32,9 @@
     "support_platforms": [
       "aiocqhttp"
     ],
-    "updated_at": "2026-12-19T17:28:21Z",
-    "commit_sha": "8f9c79309c9a0b62a55458a17ff406750e51f95e",
+    "updated_at": "2026-12-20T23:46:03Z",
+    "commit_sha": "10b1f9c1067313d32b7d998eeaac19bf87fcec87",
     "logo": "https://yesbabeiwill.github.io/astrbot-registry/logo.png",
-    "download_url": "https://codeload.github.com/yesbabeiwill/astrbot_plugin_aethermate/zip/8f9c79309c9a0b62a55458a17ff406750e51f95e"
+    "download_url": "https://codeload.github.com/yesbabeiwill/astrbot_plugin_aethermate/zip/10b1f9c1067313d32b7d998eeaac19bf87fcec87"
   }
 }
